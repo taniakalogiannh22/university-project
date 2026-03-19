@@ -1,0 +1,36 @@
+/* Κάρτες στατιστικών στην αρχική σελίδα */
+.stat-card {
+    border-radius: 12px;
+    box-shadow: 0 4px 8px rgba(0,0,0,0.1);
+}
+
+/* Κουμπιά */
+.btn {
+    margin-right: 5px;
+}
+
+/* Χρώμα breadcrumb */
+.breadcrumb {
+    background-color: #f8f9fa;
+    border-radius: 5px;
+    padding: 0.5rem 1rem;
+}
+
+/* Στο main container */
+main.container {
+    margin-top: 20px;
+    margin-bottom: 40px;
+}
+
+/* Μαθήματα ανά εξάμηνο (boxes) */
+.semester-box {
+    border: 1px solid #ddd;
+    border-radius: 8px;
+    padding: 10px;
+    background-color: #fdfdfd;
+}
+
+/* Λίστες 5 πιο πρόσφατα μαθήματα */
+#recentList li {
+    font-weight: 500;
+}

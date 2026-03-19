@@ -1,0 +1,72 @@
+<!DOCTYPE html>
+<html lang="el">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Search Results</title>
+    <link href="https://cdn.jsdelivr.net/npm/bootstrap@5.3.2/dist/css/bootstrap.min.css" rel="stylesheet">
+    <link rel="stylesheet" href="style.css">
+    <script src="search-results.js" defer></script>
+</head>
+<body>
+<nav class="navbar navbar-expand-lg navbar-dark bg-primary mb-4">
+  <div class="container-fluid">
+    <a class="navbar-brand" href="index.html">University Courses</a>
+    <button class="navbar-toggler" type="button" data-bs-toggle="collapse" data-bs-target="#navbarNav"
+      aria-controls="navbarNav" aria-expanded="false" aria-label="Toggle navigation">
+      <span class="navbar-toggler-icon"></span>
+    </button>
+    <div class="collapse navbar-collapse" id="navbarNav">
+      <ul class="navbar-nav">
+        <li class="nav-item"><a class="nav-link" href="index.html">Home</a></li>
+        <li class="nav-item"><a class="nav-link" href="insert-course.html">Insert Course</a></li>
+        <li class="nav-item"><a class="nav-link active" href="search-results.html">Search Results</a></li>
+      </ul>
+    </div>
+  </div>
+</nav>
+
+<nav aria-label="breadcrumb">
+  <ol class="breadcrumb">
+    <li class="breadcrumb-item"><a href="index.html">Home</a></li>
+    <li class="breadcrumb-item active" aria-current="page">Search Results</li>
+  </ol>
+</nav>
+
+<main class="container mt-4">
+  <h2>Search Courses</h2>
+  
+  <div class="row g-3 mb-3">
+    <div class="col-md-4">
+      <input type="text" id="keyword" class="form-control" placeholder="Enter keyword...">
+    </div>
+    <div class="col-md-4">
+      <select id="statusFilter" class="form-select">
+        <option value="All">All Status</option>
+        <option value="Available">Available</option>
+        <option value="Unavailable">Unavailable</option>
+      </select>
+    </div>
+    <div class="col-md-4">
+      <input type="number" id="semesterFilter" class="form-control" placeholder="Semester > ">
+    </div>
+  </div>
+
+  <table class="table table-striped">
+    <thead>
+      <tr>
+        <th>Code</th>
+        <th>Title</th>
+        <th>Semester</th>
+        <th>Status</th>
+      </tr>
+    </thead>
+    <tbody id="resultsBody">
+      <!-- Τα αποτελέσματα θα εμφανιστούν εδώ από το JS -->
+    </tbody>
+  </table>
+</main>
+
+<script src="https://cdn.jsdelivr.net/npm/bootstrap@5.3.2/dist/js/bootstrap.bundle.min.js"></script>
+</body>
+</html>
